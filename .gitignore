@@ -1,0 +1,97 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Data files (keep structure, ignore large files)
+*.h5ad
+*.h5
+*.mtx
+*.gz
+*.tar
+*.zip
+*.tgz
+
+# Mouse data and experimental data
+*mouse*
+*Mouse*
+*MOUSE*
+data/raw/
+data/processed/
+data/experimental/
+*V11d01*
+*visium*
+*spatial_data*
+
+# Results and outputs
+results/
+outputs/
+cache/
+temp/
+*.log
+*.png
+*.pdf
+*.svg
+*.html
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Docker
+.dockerignore
+
+# Configuration (keep template, ignore local)
+config/local_*.yaml
+config/*_local.yaml
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# Large model files
+models/
+checkpoints/
+weights/

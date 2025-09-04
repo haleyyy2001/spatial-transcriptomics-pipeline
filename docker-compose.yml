@@ -1,0 +1,123 @@
+version: '3.8'
+
+services:
+  # Main spatial analysis pipeline
+  spatial-analysis:
+    build: .
+    container_name: spatial_transcriptomics_pipeline
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./data:/app/data:ro
+      - ./results:/app/results
+      - ./output:/app/output
+      - ./config:/app/config:ro
+      - ./logs:/app/logs
+    environment:
+      - PYTHONPATH=/app
+      - FLASK_ENV=development
+      - LOG_LEVEL=INFO
+    restart: unless-stopped
+    networks:
+      - spatial-network
+    healthcheck:
+      test: ["CMD", "python", "-c", "import sys; sys.exit(0)"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+  # Interactive Jupyter environment
+  jupyter:
+    build: .
+    container_name: spatial_jupyter
+    ports:
+      - "8888:8888"
+    volumes:
+      - ./notebooks:/app/notebooks
+      - ./data:/app/data:ro
+      - ./results:/app/results
+      - ./output:/app/output
+      - ./config:/app/config:ro
+    environment:
+      - PYTHONPATH=/app
+      - JUPYTER_ENABLE_LAB=yes
+    command: >
+      bash -c "
+        mkdir -p /app/notebooks &&
+        jupyter lab --ip=0.0.0.0 --port=8888 --no-browser --allow-root
+        --ServerApp.token='' --ServerApp.password=''
+        --ServerApp.allow_origin='*' --ServerApp.allow_remote_access=True
+      "
+    restart: unless-stopped
+    networks:
+      - spatial-network
+
+  # Dashboard service for interactive visualization
+  dashboard:
+    build: .
+    container_name: spatial_dashboard
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./data:/app/data:ro
+      - ./results:/app/results:ro
+      - ./output:/app/output:ro
+      - ./config:/app/config:ro
+    environment:
+      - PYTHONPATH=/app
+      - STREAMLIT_SERVER_PORT=8501
+      - STREAMLIT_SERVER_ADDRESS=0.0.0.0
+    command: >
+      bash -c "
+        if [ -f src/biomarkers/dashboard_app.py ]; then
+          streamlit run src/biomarkers/dashboard_app.py --server.port 8501 --server.address 0.0.0.0
+        else
+          echo 'Dashboard app not found, starting shell'
+          sleep infinity
+        fi
+      "
+    restart: unless-stopped
+    networks:
+      - spatial-network
+    depends_on:
+      - spatial-analysis
+
+  # API service for programmatic access
+  api:
+    build: .
+    container_name: spatial_api
+    ports:
+      - "8082:8082"
+    volumes:
+      - ./data:/app/data:ro
+      - ./results:/app/results:ro
+      - ./config:/app/config:ro
+    environment:
+      - PYTHONPATH=/app
+      - FASTAPI_HOST=0.0.0.0
+      - FASTAPI_PORT=8082
+    command: >
+      bash -c "
+        if [ -f src/biomarkers/api_app.py ]; then
+          python src/biomarkers/api_app.py
+        else
+          echo 'API app not found, starting shell'
+          sleep infinity
+        fi
+      "
+    restart: unless-stopped
+    networks:
+      - spatial-network
+    depends_on:
+      - spatial-analysis
+
+networks:
+  spatial-network:
+    driver: bridge
+
+volumes:
+  spatial_results:
+    driver: local
+  spatial_logs:
+    driver: local

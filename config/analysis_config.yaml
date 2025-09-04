@@ -1,0 +1,122 @@
+# Spatial Transcriptomics Analysis Configuration
+
+# Data paths and samples
+data:
+  base_path: "/app/data"
+  samples:
+    control: ["a1", "b1"]
+    exercise: ["c1", "d1"]
+  output_dir: "/app/results"
+
+# Clustering configuration
+clustering:
+  methods: ["spagcn", "leiden", "banksy", "covet"]
+  parameters:
+    leiden:
+      resolution: [0.3, 0.5, 0.8, 1.0]
+      n_neighbors: 15
+    spagcn:
+      n_clusters: 10
+      p: 0.5
+      l: 200
+    banksy:
+      k_geom: 15
+      lambda_param: 0.2
+    covet:
+      n_factors: 10
+      n_neighbors: 30
+
+# Biomarker discovery configuration  
+biomarkers:
+  ml_methods: ["logistic", "xgboost", "randomforest", "svm"]
+  cross_validation:
+    cv_folds: 5
+    test_size: 0.2
+    random_state: 42
+  feature_selection:
+    max_features: null  # Use all features
+    min_expression: 0.1
+    min_cells: 0.05
+  model_parameters:
+    logistic:
+      C: 1.0
+      max_iter: 1000
+    xgboost:
+      n_estimators: 100
+      max_depth: 6
+      learning_rate: 0.1
+    randomforest:
+      n_estimators: 100
+      max_depth: 10
+      random_state: 42
+    svm:
+      C: 1.0
+      kernel: "rbf"
+
+# Cell type annotation configuration
+annotation:
+  marker_database: "/app/data/liver_markers/liver_markers_metadata.json"
+  thresholds:
+    min_marker_coverage: 0.2
+    min_expression_threshold: 0.1
+    min_cells_expressed: 0.05
+    confidence_threshold: 0.5
+  cell_types:
+    - "Hepatocyte_Zone1_Periportal"
+    - "Hepatocyte_Zone2_Midzonal" 
+    - "Hepatocyte_Zone3_Pericentral"
+    - "Kupffer_TIM4_positive"
+    - "Kupffer_TIM4_negative"
+    - "Stellate_Quiescent"
+    - "Stellate_Activated"
+    - "Endothelial_LSEC"
+    - "Cholangiocytes"
+
+# Visualization configuration
+visualization:
+  figure_size: [12, 8]
+  dpi: 300
+  color_palettes:
+    clustering: "tab20"
+    cell_types: "Set3"
+    expression: "viridis"
+  plot_types:
+    - "spatial_overlay"
+    - "heatmap"
+    - "dotplot" 
+    - "violin_plot"
+    - "pca_plot"
+
+# Quality control parameters
+quality_control:
+  min_genes_per_cell: 200
+  max_genes_per_cell: 5000
+  min_counts_per_cell: 500
+  max_counts_per_cell: 30000
+  mitochondrial_threshold: 20.0
+  ribosomal_threshold: 50.0
+
+# Statistical analysis
+statistics:
+  differential_expression:
+    method: "wilcoxon"
+    min_logfc: 0.25
+    min_pct: 0.1
+    adjust_pvalues: true
+    alpha: 0.05
+  pathway_analysis:
+    databases: ["GO_Biological_Process", "KEGG_2021_Mouse"]
+    fdr_threshold: 0.05
+
+# Performance settings
+performance:
+  n_jobs: -1  # Use all available cores
+  chunk_size: 1000
+  memory_limit: "16G"
+  cache_enabled: true
+  
+# Logging configuration
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  log_file: "/app/results/analysis.log"

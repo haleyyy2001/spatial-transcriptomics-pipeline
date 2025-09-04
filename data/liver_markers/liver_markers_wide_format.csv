@@ -1,0 +1,20 @@
+cell_type,description,functional_category,confidence_threshold,pathways,hex_color,n_markers,marker_genes
+Hepatocyte_Zone1_Periportal,Zone 1 periportal hepatocytes,metabolism,0.6,"Urea cycle, Gluconeogenesis, Amino acid metabolism, β-oxidation",#2E7D32,16,Arg1; Cps1; Ass1; Asl; Otc; Pck1; G6pc; Fbp1; Hal; Pah; Hpd; Sds; Cpt1a; Cpt2; Acox1; Hmgcs2
+Hepatocyte_Zone2_Midzonal,Zone 2 midzonal hepatocytes,metabolism,0.5,"Phase I/II drug metabolism, Xenobiotic processing",#1976D2,11,Cyp3a11; Cyp3a13; Cyp2c29; Cyp2d9; Ugt1a1; Sult2a1; Ces1g; Ces1d; Ephx1; Hamp; Igfbp2
+Hepatocyte_Zone3_Pericentral,Zone 3 pericentral hepatocytes,metabolism,0.6,"Glutamine synthesis, Lipogenesis, Detoxification, Wnt signaling",#D32F2F,13,Glul; Cyp2e1; Cyp1a2; Oat; Axin2; Lect2; Rnase4; Fasn; Acly; Scd1; Gstm1; Gstm3; Gstp1
+Kupffer_TIM4_positive,TIM4+ resident Kupffer cells,immune,0.65,"Resident macrophage functions, Complement activation",#7B1FA2,10,Timd4; Clec4f; Vsig4; Id3; Marco; Cd5l; Spic; C1qa; C1qb; C1qc
+Kupffer_TIM4_negative,TIM4- Kupffer cells,immune,0.5,"Inflammatory macrophage functions, Monocyte recruitment",#8E24AA,9,Cd68; Adgre1; Itgam; Ccr2; Ly6c2; Cx3cr1; Lyz2; Csf1r; Cd163
+Stellate_Quiescent,Quiescent hepatic stellate cells,structural,0.6,"Vitamin A storage, ECM homeostasis",#FF6F00,9,Lrat; Reln; Ecm1; Des; Gfap; Vim; Pdgfrb; Hand2; Cygb
+Stellate_Activated,Activated stellate cells,structural,0.6,"Fibrosis, ECM remodeling, Wound healing",#FF8F00,9,Acta2; Col1a1; Col1a2; Timp1; Mmp2; Mmp9; Loxl2; Postn; Fn1
+Endothelial_LSEC,Liver sinusoidal endothelial cells,vascular,0.55,"Endocytosis, Fenestration, Immune surveillance",#0288D1,9,Lyve1; Stab1; Stab2; Fcgr2b; Clec14a; Mmrn1; Pecam1; Kdr; Flt1
+Endothelial_Central_Vein,Central vein endothelial cells,vascular,0.6,"Wnt signaling, Central vein development",#E91E63,8,Rspo3; Wnt2; Wnt9b; Tbx3; Cdh13; Gpr182; Pecam1; Stab2
+Endothelial_Portal_Vein,Portal vein endothelial cells,vascular,0.55,"Portal circulation, Arterial specification",#3F51B5,8,Emcn; Dll4; Efnb2; Hhex; Mafb; Gja4; Pecam1; Cdh5
+Cholangiocytes,Bile duct epithelial cells,epithelial,0.65,"Bile formation, Ion transport, Epithelial barrier",#00897B,9,Krt19; Krt7; Epcam; Sox9; Hnf1b; Onecut1; Cftr; Aqp1; Spp1
+T_Cells_CD4,CD4+ T cells,immune,0.5,"Helper T cell functions, Cytokine production",#43A047,8,Cd3e; Cd3d; Cd4; Il2; Il4; Foxp3; Tcra; Tcrb
+T_Cells_CD8,CD8+ T cells,immune,0.5,"Cytotoxic T cell functions, Cell killing",#2E7D32,8,Cd3e; Cd3d; Cd8a; Gzma; Gzmb; Prf1; Tcra; Tcrb
+NK_NKT_Cells,NK and NKT cells,immune,0.5,"Natural killing, Innate immunity, Lipid recognition",#5E35B1,8,Ncr1; Klrd1; Nkg7; Zbtb16; Cd1d; Mr1; Gzma; Gzmb
+B_Cells,B lymphocytes,immune,0.5,"Antibody production, Humoral immunity",#1E88E5,7,Cd19; Cd79a; Cd79b; Ms4a1; Pax5; Ighm; Ighd
+Neutrophils,Neutrophils,immune,0.6,"Neutrophil degranulation, Bacterial killing",#FDD835,8,S100a8; S100a9; Ly6g; Mpo; Elane; Lcn2; Cxcr2; Itgam
+Dendritic_Cells,Dendritic cells,immune,0.5,"Antigen presentation, T cell activation",#FB8C00,8,Itgax; H2-Aa; H2-Ab1; Cd86; Cd80; Cd83; Flt3; Zbtb46
+Hepatic_Progenitors,Hepatic progenitor cells,progenitor,0.55,"Stem cell maintenance, Liver regeneration",#EC407A,7,Lgr5; Sox9; Cd44; Prom1; Thy1; Afp; Dlk1
+Portal_Fibroblasts,Portal fibroblasts,structural,0.5,"Portal tract structure, ECM production",#8D6E63,8,Thy1; Pdgfra; Col1a1; Dcn; Lum; Bgn; Fbln1; Fbln2

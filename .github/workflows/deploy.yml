@@ -1,0 +1,99 @@
+name: Deploy Pipeline
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+
+jobs:
+  deploy-docs:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - uses: actions/checkout@v4
+    
+    - name: Set up Python
+      uses: actions/setup-python@v4
+      with:
+        python-version: 3.9
+    
+    - name: Install documentation dependencies
+      run: |
+        pip install sphinx sphinx-rtd-theme myst-parser
+        pip install -r requirements.txt
+    
+    - name: Build documentation
+      run: |
+        cd docs
+        sphinx-build -b html . _build/html
+    
+    - name: Deploy to GitHub Pages
+      uses: peaceiris/actions-gh-pages@v3
+      if: github.ref == 'refs/heads/main'
+      with:
+        github_token: ${{ secrets.GITHUB_TOKEN }}
+        publish_dir: ./docs/_build/html
+
+  deploy-docker:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - uses: actions/checkout@v4
+    
+    - name: Set up Docker Buildx
+      uses: docker/setup-buildx-action@v3
+    
+    - name: Log in to Docker Hub
+      uses: docker/login-action@v3
+      with:
+        username: ${{ secrets.DOCKERHUB_USERNAME }}
+        password: ${{ secrets.DOCKERHUB_TOKEN }}
+    
+    - name: Extract version from tag
+      id: version
+      run: echo "version=${GITHUB_REF#refs/tags/}" >> $GITHUB_OUTPUT
+    
+    - name: Build and push release Docker image
+      uses: docker/build-push-action@v5
+      with:
+        context: .
+        platforms: linux/amd64,linux/arm64
+        push: true
+        tags: |
+          ${{ secrets.DOCKERHUB_USERNAME }}/spatial-transcriptomics:${{ steps.version.outputs.version }}
+          ${{ secrets.DOCKERHUB_USERNAME }}/spatial-transcriptomics:stable
+
+  create-release-assets:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - uses: actions/checkout@v4
+    
+    - name: Create release archive
+      run: |
+        # Create clean distribution without data files
+        mkdir -p release-assets
+        
+        # Copy essential files
+        cp -r src/ release-assets/
+        cp -r scripts/ release-assets/
+        cp -r config/ release-assets/
+        cp -r docs/ release-assets/
+        cp requirements.txt Dockerfile docker-compose.yml README.md LICENSE release-assets/
+        
+        # Create sample data structure
+        mkdir -p release-assets/data/sample_data
+        echo "# Place your spatial transcriptomics data here" > release-assets/data/README.md
+        
+        # Create archive
+        tar -czf spatial-transcriptomics-pipeline-${{ github.ref_name }}.tar.gz -C release-assets .
+    
+    - name: Upload release assets
+      uses: actions/upload-release-asset@v1
+      env:
+        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      with:
+        upload_url: ${{ github.event.release.upload_url }}
+        asset_path: ./spatial-transcriptomics-pipeline-${{ github.ref_name }}.tar.gz
+        asset_name: spatial-transcriptomics-pipeline-${{ github.ref_name }}.tar.gz
+        asset_content_type: application/gzip

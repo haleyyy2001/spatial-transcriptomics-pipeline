@@ -1,0 +1,174 @@
+cell_type,gene_symbol,description,functional_category,confidence_threshold,pathways,hex_color
+Hepatocyte_Zone1_Periportal,Arg1,Zone 1 periportal hepatocytes,metabolism,0.6,"Urea cycle, Gluconeogenesis, Amino acid metabolism, β-oxidation",#2E7D32
+Hepatocyte_Zone1_Periportal,Cps1,Zone 1 periportal hepatocytes,metabolism,0.6,"Urea cycle, Gluconeogenesis, Amino acid metabolism, β-oxidation",#2E7D32
+Hepatocyte_Zone1_Periportal,Ass1,Zone 1 periportal hepatocytes,metabolism,0.6,"Urea cycle, Gluconeogenesis, Amino acid metabolism, β-oxidation",#2E7D32
+Hepatocyte_Zone1_Periportal,Asl,Zone 1 periportal hepatocytes,metabolism,0.6,"Urea cycle, Gluconeogenesis, Amino acid metabolism, β-oxidation",#2E7D32
+Hepatocyte_Zone1_Periportal,Otc,Zone 1 periportal hepatocytes,metabolism,0.6,"Urea cycle, Gluconeogenesis, Amino acid metabolism, β-oxidation",#2E7D32
+Hepatocyte_Zone1_Periportal,Pck1,Zone 1 periportal hepatocytes,metabolism,0.6,"Urea cycle, Gluconeogenesis, Amino acid metabolism, β-oxidation",#2E7D32
+Hepatocyte_Zone1_Periportal,G6pc,Zone 1 periportal hepatocytes,metabolism,0.6,"Urea cycle, Gluconeogenesis, Amino acid metabolism, β-oxidation",#2E7D32
+Hepatocyte_Zone1_Periportal,Fbp1,Zone 1 periportal hepatocytes,metabolism,0.6,"Urea cycle, Gluconeogenesis, Amino acid metabolism, β-oxidation",#2E7D32
+Hepatocyte_Zone1_Periportal,Hal,Zone 1 periportal hepatocytes,metabolism,0.6,"Urea cycle, Gluconeogenesis, Amino acid metabolism, β-oxidation",#2E7D32
+Hepatocyte_Zone1_Periportal,Pah,Zone 1 periportal hepatocytes,metabolism,0.6,"Urea cycle, Gluconeogenesis, Amino acid metabolism, β-oxidation",#2E7D32
+Hepatocyte_Zone1_Periportal,Hpd,Zone 1 periportal hepatocytes,metabolism,0.6,"Urea cycle, Gluconeogenesis, Amino acid metabolism, β-oxidation",#2E7D32
+Hepatocyte_Zone1_Periportal,Sds,Zone 1 periportal hepatocytes,metabolism,0.6,"Urea cycle, Gluconeogenesis, Amino acid metabolism, β-oxidation",#2E7D32
+Hepatocyte_Zone1_Periportal,Cpt1a,Zone 1 periportal hepatocytes,metabolism,0.6,"Urea cycle, Gluconeogenesis, Amino acid metabolism, β-oxidation",#2E7D32
+Hepatocyte_Zone1_Periportal,Cpt2,Zone 1 periportal hepatocytes,metabolism,0.6,"Urea cycle, Gluconeogenesis, Amino acid metabolism, β-oxidation",#2E7D32
+Hepatocyte_Zone1_Periportal,Acox1,Zone 1 periportal hepatocytes,metabolism,0.6,"Urea cycle, Gluconeogenesis, Amino acid metabolism, β-oxidation",#2E7D32
+Hepatocyte_Zone1_Periportal,Hmgcs2,Zone 1 periportal hepatocytes,metabolism,0.6,"Urea cycle, Gluconeogenesis, Amino acid metabolism, β-oxidation",#2E7D32
+Hepatocyte_Zone2_Midzonal,Cyp3a11,Zone 2 midzonal hepatocytes,metabolism,0.5,"Phase I/II drug metabolism, Xenobiotic processing",#1976D2
+Hepatocyte_Zone2_Midzonal,Cyp3a13,Zone 2 midzonal hepatocytes,metabolism,0.5,"Phase I/II drug metabolism, Xenobiotic processing",#1976D2
+Hepatocyte_Zone2_Midzonal,Cyp2c29,Zone 2 midzonal hepatocytes,metabolism,0.5,"Phase I/II drug metabolism, Xenobiotic processing",#1976D2
+Hepatocyte_Zone2_Midzonal,Cyp2d9,Zone 2 midzonal hepatocytes,metabolism,0.5,"Phase I/II drug metabolism, Xenobiotic processing",#1976D2
+Hepatocyte_Zone2_Midzonal,Ugt1a1,Zone 2 midzonal hepatocytes,metabolism,0.5,"Phase I/II drug metabolism, Xenobiotic processing",#1976D2
+Hepatocyte_Zone2_Midzonal,Sult2a1,Zone 2 midzonal hepatocytes,metabolism,0.5,"Phase I/II drug metabolism, Xenobiotic processing",#1976D2
+Hepatocyte_Zone2_Midzonal,Ces1g,Zone 2 midzonal hepatocytes,metabolism,0.5,"Phase I/II drug metabolism, Xenobiotic processing",#1976D2
+Hepatocyte_Zone2_Midzonal,Ces1d,Zone 2 midzonal hepatocytes,metabolism,0.5,"Phase I/II drug metabolism, Xenobiotic processing",#1976D2
+Hepatocyte_Zone2_Midzonal,Ephx1,Zone 2 midzonal hepatocytes,metabolism,0.5,"Phase I/II drug metabolism, Xenobiotic processing",#1976D2
+Hepatocyte_Zone2_Midzonal,Hamp,Zone 2 midzonal hepatocytes,metabolism,0.5,"Phase I/II drug metabolism, Xenobiotic processing",#1976D2
+Hepatocyte_Zone2_Midzonal,Igfbp2,Zone 2 midzonal hepatocytes,metabolism,0.5,"Phase I/II drug metabolism, Xenobiotic processing",#1976D2
+Hepatocyte_Zone3_Pericentral,Glul,Zone 3 pericentral hepatocytes,metabolism,0.6,"Glutamine synthesis, Lipogenesis, Detoxification, Wnt signaling",#D32F2F
+Hepatocyte_Zone3_Pericentral,Cyp2e1,Zone 3 pericentral hepatocytes,metabolism,0.6,"Glutamine synthesis, Lipogenesis, Detoxification, Wnt signaling",#D32F2F
+Hepatocyte_Zone3_Pericentral,Cyp1a2,Zone 3 pericentral hepatocytes,metabolism,0.6,"Glutamine synthesis, Lipogenesis, Detoxification, Wnt signaling",#D32F2F
+Hepatocyte_Zone3_Pericentral,Oat,Zone 3 pericentral hepatocytes,metabolism,0.6,"Glutamine synthesis, Lipogenesis, Detoxification, Wnt signaling",#D32F2F
+Hepatocyte_Zone3_Pericentral,Axin2,Zone 3 pericentral hepatocytes,metabolism,0.6,"Glutamine synthesis, Lipogenesis, Detoxification, Wnt signaling",#D32F2F
+Hepatocyte_Zone3_Pericentral,Lect2,Zone 3 pericentral hepatocytes,metabolism,0.6,"Glutamine synthesis, Lipogenesis, Detoxification, Wnt signaling",#D32F2F
+Hepatocyte_Zone3_Pericentral,Rnase4,Zone 3 pericentral hepatocytes,metabolism,0.6,"Glutamine synthesis, Lipogenesis, Detoxification, Wnt signaling",#D32F2F
+Hepatocyte_Zone3_Pericentral,Fasn,Zone 3 pericentral hepatocytes,metabolism,0.6,"Glutamine synthesis, Lipogenesis, Detoxification, Wnt signaling",#D32F2F
+Hepatocyte_Zone3_Pericentral,Acly,Zone 3 pericentral hepatocytes,metabolism,0.6,"Glutamine synthesis, Lipogenesis, Detoxification, Wnt signaling",#D32F2F
+Hepatocyte_Zone3_Pericentral,Scd1,Zone 3 pericentral hepatocytes,metabolism,0.6,"Glutamine synthesis, Lipogenesis, Detoxification, Wnt signaling",#D32F2F
+Hepatocyte_Zone3_Pericentral,Gstm1,Zone 3 pericentral hepatocytes,metabolism,0.6,"Glutamine synthesis, Lipogenesis, Detoxification, Wnt signaling",#D32F2F
+Hepatocyte_Zone3_Pericentral,Gstm3,Zone 3 pericentral hepatocytes,metabolism,0.6,"Glutamine synthesis, Lipogenesis, Detoxification, Wnt signaling",#D32F2F
+Hepatocyte_Zone3_Pericentral,Gstp1,Zone 3 pericentral hepatocytes,metabolism,0.6,"Glutamine synthesis, Lipogenesis, Detoxification, Wnt signaling",#D32F2F
+Kupffer_TIM4_positive,Timd4,TIM4+ resident Kupffer cells,immune,0.65,"Resident macrophage functions, Complement activation",#7B1FA2
+Kupffer_TIM4_positive,Clec4f,TIM4+ resident Kupffer cells,immune,0.65,"Resident macrophage functions, Complement activation",#7B1FA2
+Kupffer_TIM4_positive,Vsig4,TIM4+ resident Kupffer cells,immune,0.65,"Resident macrophage functions, Complement activation",#7B1FA2
+Kupffer_TIM4_positive,Id3,TIM4+ resident Kupffer cells,immune,0.65,"Resident macrophage functions, Complement activation",#7B1FA2
+Kupffer_TIM4_positive,Marco,TIM4+ resident Kupffer cells,immune,0.65,"Resident macrophage functions, Complement activation",#7B1FA2
+Kupffer_TIM4_positive,Cd5l,TIM4+ resident Kupffer cells,immune,0.65,"Resident macrophage functions, Complement activation",#7B1FA2
+Kupffer_TIM4_positive,Spic,TIM4+ resident Kupffer cells,immune,0.65,"Resident macrophage functions, Complement activation",#7B1FA2
+Kupffer_TIM4_positive,C1qa,TIM4+ resident Kupffer cells,immune,0.65,"Resident macrophage functions, Complement activation",#7B1FA2
+Kupffer_TIM4_positive,C1qb,TIM4+ resident Kupffer cells,immune,0.65,"Resident macrophage functions, Complement activation",#7B1FA2
+Kupffer_TIM4_positive,C1qc,TIM4+ resident Kupffer cells,immune,0.65,"Resident macrophage functions, Complement activation",#7B1FA2
+Kupffer_TIM4_negative,Cd68,TIM4- Kupffer cells,immune,0.5,"Inflammatory macrophage functions, Monocyte recruitment",#8E24AA
+Kupffer_TIM4_negative,Adgre1,TIM4- Kupffer cells,immune,0.5,"Inflammatory macrophage functions, Monocyte recruitment",#8E24AA
+Kupffer_TIM4_negative,Itgam,TIM4- Kupffer cells,immune,0.5,"Inflammatory macrophage functions, Monocyte recruitment",#8E24AA
+Kupffer_TIM4_negative,Ccr2,TIM4- Kupffer cells,immune,0.5,"Inflammatory macrophage functions, Monocyte recruitment",#8E24AA
+Kupffer_TIM4_negative,Ly6c2,TIM4- Kupffer cells,immune,0.5,"Inflammatory macrophage functions, Monocyte recruitment",#8E24AA
+Kupffer_TIM4_negative,Cx3cr1,TIM4- Kupffer cells,immune,0.5,"Inflammatory macrophage functions, Monocyte recruitment",#8E24AA
+Kupffer_TIM4_negative,Lyz2,TIM4- Kupffer cells,immune,0.5,"Inflammatory macrophage functions, Monocyte recruitment",#8E24AA
+Kupffer_TIM4_negative,Csf1r,TIM4- Kupffer cells,immune,0.5,"Inflammatory macrophage functions, Monocyte recruitment",#8E24AA
+Kupffer_TIM4_negative,Cd163,TIM4- Kupffer cells,immune,0.5,"Inflammatory macrophage functions, Monocyte recruitment",#8E24AA
+Stellate_Quiescent,Lrat,Quiescent hepatic stellate cells,structural,0.6,"Vitamin A storage, ECM homeostasis",#FF6F00
+Stellate_Quiescent,Reln,Quiescent hepatic stellate cells,structural,0.6,"Vitamin A storage, ECM homeostasis",#FF6F00
+Stellate_Quiescent,Ecm1,Quiescent hepatic stellate cells,structural,0.6,"Vitamin A storage, ECM homeostasis",#FF6F00
+Stellate_Quiescent,Des,Quiescent hepatic stellate cells,structural,0.6,"Vitamin A storage, ECM homeostasis",#FF6F00
+Stellate_Quiescent,Gfap,Quiescent hepatic stellate cells,structural,0.6,"Vitamin A storage, ECM homeostasis",#FF6F00
+Stellate_Quiescent,Vim,Quiescent hepatic stellate cells,structural,0.6,"Vitamin A storage, ECM homeostasis",#FF6F00
+Stellate_Quiescent,Pdgfrb,Quiescent hepatic stellate cells,structural,0.6,"Vitamin A storage, ECM homeostasis",#FF6F00
+Stellate_Quiescent,Hand2,Quiescent hepatic stellate cells,structural,0.6,"Vitamin A storage, ECM homeostasis",#FF6F00
+Stellate_Quiescent,Cygb,Quiescent hepatic stellate cells,structural,0.6,"Vitamin A storage, ECM homeostasis",#FF6F00
+Stellate_Activated,Acta2,Activated stellate cells,structural,0.6,"Fibrosis, ECM remodeling, Wound healing",#FF8F00
+Stellate_Activated,Col1a1,Activated stellate cells,structural,0.6,"Fibrosis, ECM remodeling, Wound healing",#FF8F00
+Stellate_Activated,Col1a2,Activated stellate cells,structural,0.6,"Fibrosis, ECM remodeling, Wound healing",#FF8F00
+Stellate_Activated,Timp1,Activated stellate cells,structural,0.6,"Fibrosis, ECM remodeling, Wound healing",#FF8F00
+Stellate_Activated,Mmp2,Activated stellate cells,structural,0.6,"Fibrosis, ECM remodeling, Wound healing",#FF8F00
+Stellate_Activated,Mmp9,Activated stellate cells,structural,0.6,"Fibrosis, ECM remodeling, Wound healing",#FF8F00
+Stellate_Activated,Loxl2,Activated stellate cells,structural,0.6,"Fibrosis, ECM remodeling, Wound healing",#FF8F00
+Stellate_Activated,Postn,Activated stellate cells,structural,0.6,"Fibrosis, ECM remodeling, Wound healing",#FF8F00
+Stellate_Activated,Fn1,Activated stellate cells,structural,0.6,"Fibrosis, ECM remodeling, Wound healing",#FF8F00
+Endothelial_LSEC,Lyve1,Liver sinusoidal endothelial cells,vascular,0.55,"Endocytosis, Fenestration, Immune surveillance",#0288D1
+Endothelial_LSEC,Stab1,Liver sinusoidal endothelial cells,vascular,0.55,"Endocytosis, Fenestration, Immune surveillance",#0288D1
+Endothelial_LSEC,Stab2,Liver sinusoidal endothelial cells,vascular,0.55,"Endocytosis, Fenestration, Immune surveillance",#0288D1
+Endothelial_LSEC,Fcgr2b,Liver sinusoidal endothelial cells,vascular,0.55,"Endocytosis, Fenestration, Immune surveillance",#0288D1
+Endothelial_LSEC,Clec14a,Liver sinusoidal endothelial cells,vascular,0.55,"Endocytosis, Fenestration, Immune surveillance",#0288D1
+Endothelial_LSEC,Mmrn1,Liver sinusoidal endothelial cells,vascular,0.55,"Endocytosis, Fenestration, Immune surveillance",#0288D1
+Endothelial_LSEC,Pecam1,Liver sinusoidal endothelial cells,vascular,0.55,"Endocytosis, Fenestration, Immune surveillance",#0288D1
+Endothelial_LSEC,Kdr,Liver sinusoidal endothelial cells,vascular,0.55,"Endocytosis, Fenestration, Immune surveillance",#0288D1
+Endothelial_LSEC,Flt1,Liver sinusoidal endothelial cells,vascular,0.55,"Endocytosis, Fenestration, Immune surveillance",#0288D1
+Endothelial_Central_Vein,Rspo3,Central vein endothelial cells,vascular,0.6,"Wnt signaling, Central vein development",#E91E63
+Endothelial_Central_Vein,Wnt2,Central vein endothelial cells,vascular,0.6,"Wnt signaling, Central vein development",#E91E63
+Endothelial_Central_Vein,Wnt9b,Central vein endothelial cells,vascular,0.6,"Wnt signaling, Central vein development",#E91E63
+Endothelial_Central_Vein,Tbx3,Central vein endothelial cells,vascular,0.6,"Wnt signaling, Central vein development",#E91E63
+Endothelial_Central_Vein,Cdh13,Central vein endothelial cells,vascular,0.6,"Wnt signaling, Central vein development",#E91E63
+Endothelial_Central_Vein,Gpr182,Central vein endothelial cells,vascular,0.6,"Wnt signaling, Central vein development",#E91E63
+Endothelial_Central_Vein,Pecam1,Central vein endothelial cells,vascular,0.6,"Wnt signaling, Central vein development",#E91E63
+Endothelial_Central_Vein,Stab2,Central vein endothelial cells,vascular,0.6,"Wnt signaling, Central vein development",#E91E63
+Endothelial_Portal_Vein,Emcn,Portal vein endothelial cells,vascular,0.55,"Portal circulation, Arterial specification",#3F51B5
+Endothelial_Portal_Vein,Dll4,Portal vein endothelial cells,vascular,0.55,"Portal circulation, Arterial specification",#3F51B5
+Endothelial_Portal_Vein,Efnb2,Portal vein endothelial cells,vascular,0.55,"Portal circulation, Arterial specification",#3F51B5
+Endothelial_Portal_Vein,Hhex,Portal vein endothelial cells,vascular,0.55,"Portal circulation, Arterial specification",#3F51B5
+Endothelial_Portal_Vein,Mafb,Portal vein endothelial cells,vascular,0.55,"Portal circulation, Arterial specification",#3F51B5
+Endothelial_Portal_Vein,Gja4,Portal vein endothelial cells,vascular,0.55,"Portal circulation, Arterial specification",#3F51B5
+Endothelial_Portal_Vein,Pecam1,Portal vein endothelial cells,vascular,0.55,"Portal circulation, Arterial specification",#3F51B5
+Endothelial_Portal_Vein,Cdh5,Portal vein endothelial cells,vascular,0.55,"Portal circulation, Arterial specification",#3F51B5
+Cholangiocytes,Krt19,Bile duct epithelial cells,epithelial,0.65,"Bile formation, Ion transport, Epithelial barrier",#00897B
+Cholangiocytes,Krt7,Bile duct epithelial cells,epithelial,0.65,"Bile formation, Ion transport, Epithelial barrier",#00897B
+Cholangiocytes,Epcam,Bile duct epithelial cells,epithelial,0.65,"Bile formation, Ion transport, Epithelial barrier",#00897B
+Cholangiocytes,Sox9,Bile duct epithelial cells,epithelial,0.65,"Bile formation, Ion transport, Epithelial barrier",#00897B
+Cholangiocytes,Hnf1b,Bile duct epithelial cells,epithelial,0.65,"Bile formation, Ion transport, Epithelial barrier",#00897B
+Cholangiocytes,Onecut1,Bile duct epithelial cells,epithelial,0.65,"Bile formation, Ion transport, Epithelial barrier",#00897B
+Cholangiocytes,Cftr,Bile duct epithelial cells,epithelial,0.65,"Bile formation, Ion transport, Epithelial barrier",#00897B
+Cholangiocytes,Aqp1,Bile duct epithelial cells,epithelial,0.65,"Bile formation, Ion transport, Epithelial barrier",#00897B
+Cholangiocytes,Spp1,Bile duct epithelial cells,epithelial,0.65,"Bile formation, Ion transport, Epithelial barrier",#00897B
+T_Cells_CD4,Cd3e,CD4+ T cells,immune,0.5,"Helper T cell functions, Cytokine production",#43A047
+T_Cells_CD4,Cd3d,CD4+ T cells,immune,0.5,"Helper T cell functions, Cytokine production",#43A047
+T_Cells_CD4,Cd4,CD4+ T cells,immune,0.5,"Helper T cell functions, Cytokine production",#43A047
+T_Cells_CD4,Il2,CD4+ T cells,immune,0.5,"Helper T cell functions, Cytokine production",#43A047
+T_Cells_CD4,Il4,CD4+ T cells,immune,0.5,"Helper T cell functions, Cytokine production",#43A047
+T_Cells_CD4,Foxp3,CD4+ T cells,immune,0.5,"Helper T cell functions, Cytokine production",#43A047
+T_Cells_CD4,Tcra,CD4+ T cells,immune,0.5,"Helper T cell functions, Cytokine production",#43A047
+T_Cells_CD4,Tcrb,CD4+ T cells,immune,0.5,"Helper T cell functions, Cytokine production",#43A047
+T_Cells_CD8,Cd3e,CD8+ T cells,immune,0.5,"Cytotoxic T cell functions, Cell killing",#2E7D32
+T_Cells_CD8,Cd3d,CD8+ T cells,immune,0.5,"Cytotoxic T cell functions, Cell killing",#2E7D32
+T_Cells_CD8,Cd8a,CD8+ T cells,immune,0.5,"Cytotoxic T cell functions, Cell killing",#2E7D32
+T_Cells_CD8,Gzma,CD8+ T cells,immune,0.5,"Cytotoxic T cell functions, Cell killing",#2E7D32
+T_Cells_CD8,Gzmb,CD8+ T cells,immune,0.5,"Cytotoxic T cell functions, Cell killing",#2E7D32
+T_Cells_CD8,Prf1,CD8+ T cells,immune,0.5,"Cytotoxic T cell functions, Cell killing",#2E7D32
+T_Cells_CD8,Tcra,CD8+ T cells,immune,0.5,"Cytotoxic T cell functions, Cell killing",#2E7D32
+T_Cells_CD8,Tcrb,CD8+ T cells,immune,0.5,"Cytotoxic T cell functions, Cell killing",#2E7D32
+NK_NKT_Cells,Ncr1,NK and NKT cells,immune,0.5,"Natural killing, Innate immunity, Lipid recognition",#5E35B1
+NK_NKT_Cells,Klrd1,NK and NKT cells,immune,0.5,"Natural killing, Innate immunity, Lipid recognition",#5E35B1
+NK_NKT_Cells,Nkg7,NK and NKT cells,immune,0.5,"Natural killing, Innate immunity, Lipid recognition",#5E35B1
+NK_NKT_Cells,Zbtb16,NK and NKT cells,immune,0.5,"Natural killing, Innate immunity, Lipid recognition",#5E35B1
+NK_NKT_Cells,Cd1d,NK and NKT cells,immune,0.5,"Natural killing, Innate immunity, Lipid recognition",#5E35B1
+NK_NKT_Cells,Mr1,NK and NKT cells,immune,0.5,"Natural killing, Innate immunity, Lipid recognition",#5E35B1
+NK_NKT_Cells,Gzma,NK and NKT cells,immune,0.5,"Natural killing, Innate immunity, Lipid recognition",#5E35B1
+NK_NKT_Cells,Gzmb,NK and NKT cells,immune,0.5,"Natural killing, Innate immunity, Lipid recognition",#5E35B1
+B_Cells,Cd19,B lymphocytes,immune,0.5,"Antibody production, Humoral immunity",#1E88E5
+B_Cells,Cd79a,B lymphocytes,immune,0.5,"Antibody production, Humoral immunity",#1E88E5
+B_Cells,Cd79b,B lymphocytes,immune,0.5,"Antibody production, Humoral immunity",#1E88E5
+B_Cells,Ms4a1,B lymphocytes,immune,0.5,"Antibody production, Humoral immunity",#1E88E5
+B_Cells,Pax5,B lymphocytes,immune,0.5,"Antibody production, Humoral immunity",#1E88E5
+B_Cells,Ighm,B lymphocytes,immune,0.5,"Antibody production, Humoral immunity",#1E88E5
+B_Cells,Ighd,B lymphocytes,immune,0.5,"Antibody production, Humoral immunity",#1E88E5
+Neutrophils,S100a8,Neutrophils,immune,0.6,"Neutrophil degranulation, Bacterial killing",#FDD835
+Neutrophils,S100a9,Neutrophils,immune,0.6,"Neutrophil degranulation, Bacterial killing",#FDD835
+Neutrophils,Ly6g,Neutrophils,immune,0.6,"Neutrophil degranulation, Bacterial killing",#FDD835
+Neutrophils,Mpo,Neutrophils,immune,0.6,"Neutrophil degranulation, Bacterial killing",#FDD835
+Neutrophils,Elane,Neutrophils,immune,0.6,"Neutrophil degranulation, Bacterial killing",#FDD835
+Neutrophils,Lcn2,Neutrophils,immune,0.6,"Neutrophil degranulation, Bacterial killing",#FDD835
+Neutrophils,Cxcr2,Neutrophils,immune,0.6,"Neutrophil degranulation, Bacterial killing",#FDD835
+Neutrophils,Itgam,Neutrophils,immune,0.6,"Neutrophil degranulation, Bacterial killing",#FDD835
+Dendritic_Cells,Itgax,Dendritic cells,immune,0.5,"Antigen presentation, T cell activation",#FB8C00
+Dendritic_Cells,H2-Aa,Dendritic cells,immune,0.5,"Antigen presentation, T cell activation",#FB8C00
+Dendritic_Cells,H2-Ab1,Dendritic cells,immune,0.5,"Antigen presentation, T cell activation",#FB8C00
+Dendritic_Cells,Cd86,Dendritic cells,immune,0.5,"Antigen presentation, T cell activation",#FB8C00
+Dendritic_Cells,Cd80,Dendritic cells,immune,0.5,"Antigen presentation, T cell activation",#FB8C00
+Dendritic_Cells,Cd83,Dendritic cells,immune,0.5,"Antigen presentation, T cell activation",#FB8C00
+Dendritic_Cells,Flt3,Dendritic cells,immune,0.5,"Antigen presentation, T cell activation",#FB8C00
+Dendritic_Cells,Zbtb46,Dendritic cells,immune,0.5,"Antigen presentation, T cell activation",#FB8C00
+Hepatic_Progenitors,Lgr5,Hepatic progenitor cells,progenitor,0.55,"Stem cell maintenance, Liver regeneration",#EC407A
+Hepatic_Progenitors,Sox9,Hepatic progenitor cells,progenitor,0.55,"Stem cell maintenance, Liver regeneration",#EC407A
+Hepatic_Progenitors,Cd44,Hepatic progenitor cells,progenitor,0.55,"Stem cell maintenance, Liver regeneration",#EC407A
+Hepatic_Progenitors,Prom1,Hepatic progenitor cells,progenitor,0.55,"Stem cell maintenance, Liver regeneration",#EC407A
+Hepatic_Progenitors,Thy1,Hepatic progenitor cells,progenitor,0.55,"Stem cell maintenance, Liver regeneration",#EC407A
+Hepatic_Progenitors,Afp,Hepatic progenitor cells,progenitor,0.55,"Stem cell maintenance, Liver regeneration",#EC407A
+Hepatic_Progenitors,Dlk1,Hepatic progenitor cells,progenitor,0.55,"Stem cell maintenance, Liver regeneration",#EC407A
+Portal_Fibroblasts,Thy1,Portal fibroblasts,structural,0.5,"Portal tract structure, ECM production",#8D6E63
+Portal_Fibroblasts,Pdgfra,Portal fibroblasts,structural,0.5,"Portal tract structure, ECM production",#8D6E63
+Portal_Fibroblasts,Col1a1,Portal fibroblasts,structural,0.5,"Portal tract structure, ECM production",#8D6E63
+Portal_Fibroblasts,Dcn,Portal fibroblasts,structural,0.5,"Portal tract structure, ECM production",#8D6E63
+Portal_Fibroblasts,Lum,Portal fibroblasts,structural,0.5,"Portal tract structure, ECM production",#8D6E63
+Portal_Fibroblasts,Bgn,Portal fibroblasts,structural,0.5,"Portal tract structure, ECM production",#8D6E63
+Portal_Fibroblasts,Fbln1,Portal fibroblasts,structural,0.5,"Portal tract structure, ECM production",#8D6E63
+Portal_Fibroblasts,Fbln2,Portal fibroblasts,structural,0.5,"Portal tract structure, ECM production",#8D6E63

@@ -1,0 +1,93 @@
+# Core scientific computing
+numpy>=1.21.0
+pandas>=1.3.0
+scipy>=1.7.0
+
+# Bioinformatics and single-cell analysis
+scanpy>=1.9.0
+anndata>=0.8.0
+h5py>=3.7.0
+
+# Machine learning
+scikit-learn>=1.0.0
+xgboost>=1.5.0
+lightgbm>=3.2.0
+
+# PyTorch ecosystem (CI/CD-ready ML pipeline)
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# MLflow for experiment tracking and model management
+mlflow>=2.5.0
+mlflow[extras]>=2.5.0
+
+# Memory optimization and profiling
+memory-profiler>=0.60.0
+psutil>=5.8.0
+
+# Advanced statistics and experimental design
+statsmodels>=0.13.0
+pingouin>=0.5.0
+scipy>=1.7.0
+
+# Interactive visualizations (Plotly dashboards)
+plotly>=5.0.0
+dash>=2.14.0
+dash-bootstrap-components>=1.4.0
+dash-plotly>=0.4.0
+kaleido>=0.2.1
+
+# Standard visualizations
+matplotlib>=3.5.0
+seaborn>=0.11.0
+bokeh>=2.4.0
+
+# Spatial transcriptomics specific
+squidpy>=1.2.0
+
+# Web frameworks for APIs and dashboards
+flask>=2.0.0
+fastapi>=0.100.0
+uvicorn[standard]>=0.20.0
+streamlit>=1.25.0
+pydantic>=2.0.0
+requests>=2.28.0
+
+# Data processing and utilities
+tqdm>=4.62.0
+pyyaml>=6.0
+joblib>=1.1.0
+jinja2>=3.0.0
+
+# Image processing
+pillow>=8.3.0
+opencv-python>=4.5.0
+
+# Jupyter notebook support
+jupyter>=1.0.0
+ipykernel>=6.0.0
+ipywidgets>=7.6.0
+jupyterlab>=3.4.0
+
+# Development and testing (CI/CD ready)
+pytest>=7.0.0
+pytest-cov>=3.0.0
+pytest-xdist>=2.5.0
+black>=22.0.0
+flake8>=5.0.0
+mypy>=0.991
+bandit>=1.7.4
+safety>=2.3.0
+
+# Documentation
+sphinx>=4.0.0
+sphinx-rtd-theme>=1.0.0
+myst-parser>=0.18.0
+
+# HPC and containerization support
+distributed>=2022.8.0
+dask>=2022.8.0
+
+# GPU memory management (optional but recommended)
+# nvidia-ml-py3>=7.352.0  # For GPU monitoring
